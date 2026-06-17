@@ -1,0 +1,15 @@
+{
+  "name": "101 Okey Asistanı",
+  "short_name": "101 Okey",
+  "description": "İstakadaki taşlara göre en iyi 101 Okey dizilimini hesaplar.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f1720",
+  "theme_color": "#0f1720",
+  "lang": "tr",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

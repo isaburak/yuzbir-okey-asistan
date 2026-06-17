@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f1720" />
+  <title>101 Okey Asistanı</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="./icon.svg" />
+  <link rel="stylesheet" href="./src/styles.css" />
+</head>
+<body>
+  <header>
+    <img src="./icon.svg" width="30" height="30" alt="" />
+    <div>
+      <h1>101 Okey Asistanı</h1>
+      <div class="sub">İstakadaki taşlara göre en iyi dizilim</div>
+    </div>
+  </header>
+
+  <!-- Gösterge + kamera -->
+  <section>
+    <div class="card">
+      <div class="label">Gösterge taşı (okey'i belirler) — isteğe bağlı</div>
+      <div class="gosterge-pick">
+        <div id="gostergeView" class="row"></div>
+        <div class="spacer"></div>
+        <button class="btn ghost" id="setGosterge">Seç</button>
+        <button class="btn ghost" id="clearGosterge">Temizle</button>
+      </div>
+      <div id="gostergePicker" class="picker" hidden></div>
+      <div class="hint" id="okeyHint"></div>
+    </div>
+
+    <div class="card">
+      <div class="row">
+        <button class="btn" id="camBtn">📷 Kamera (deneysel)</button>
+        <button class="btn" id="photoBtn">🖼️ Foto (deneysel taslak)</button>
+        <input type="file" id="photoInput" accept="image/*" hidden />
+        <button class="btn ghost" id="sampleBtn">Örnek el</button>
+        <div class="spacer"></div>
+        <button class="btn ghost" id="clearHand">Eli temizle</button>
+      </div>
+      <div id="camPanel" style="margin-top:10px;">
+        <video id="cam" playsinline muted></video>
+        <div class="row" style="margin-top:8px;">
+          <button class="btn primary" id="captureBtn">Çek & tanı</button>
+          <button class="btn ghost" id="camClose">Kapat</button>
+          <span class="hint" id="camHint"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Taş girişi -->
+  <section>
+    <div class="card">
+      <div class="label">Taş ekle</div>
+      <div class="row" id="palette"></div>
+      <div class="num-grid" id="numGrid"></div>
+      <div class="hint">Renk seç, sonra sayıya dokun. Sahte okey için ★ düğmesi.</div>
+    </div>
+    <div class="card">
+      <div class="label">İstakadaki taşların <span class="hand-count" id="handCount"></span></div>
+      <div class="rack" id="handRack"></div>
+    </div>
+  </section>
+
+  <!-- Mod + sonuç -->
+  <section>
+    <div class="label">Dizilim modu</div>
+    <div class="tabs" id="tabs"></div>
+    <div class="card" style="margin-top:12px;">
+      <div id="result"></div>
+    </div>
+  </section>
+
+  <script type="module" src="./src/app.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js').catch(() => {});
+      });
+    }
+  </script>
+</body>
+</html>

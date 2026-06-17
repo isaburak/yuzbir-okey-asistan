@@ -1,0 +1,36 @@
+{
+  "absV": 0.5,
+  "blackIndex": 3,
+  "blackSatMax": 0.343,
+  "colors": [
+    {
+      "index": 0,
+      "name": "Kırmızı",
+      "hue": 3.9,
+      "sat": 0.593,
+      "hex": "#d12c21"
+    },
+    {
+      "index": 1,
+      "name": "Turuncu",
+      "hue": 22.8,
+      "sat": 0.472,
+      "hex": "#d1743a"
+    },
+    {
+      "index": 2,
+      "name": "Turkuaz",
+      "hue": 183.3,
+      "sat": 0.456,
+      "hex": "#3ec9d1"
+    },
+    {
+      "index": 3,
+      "name": "Siyah",
+      "hue": 237,
+      "sat": 0.229,
+      "hex": "#2c2c2c",
+      "isBlack": true
+    }
+  ]
+}

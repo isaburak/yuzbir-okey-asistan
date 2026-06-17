@@ -1,0 +1,10 @@
+# bağımlılıklar (uygulama tarayıcıda çalışır; jpeg-js yalnız dev araçları için)
+node_modules/
+
+# kullanıcının taş fotoğrafları + debug çıktıları (gizlilik; uygulama gerektirmez)
+samples/
+
+# yerel araç/önizleme yapılandırması
+.claude/
+
+*.log

@@ -1,0 +1,14 @@
+{
+  "name": "yuzbir-okey-asistan",
+  "version": "0.1.0",
+  "description": "101 Okey istaka dizilim asistanı — kameradan taş tanıma + en iyi dizilim çözücüsü (PWA)",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node test/solver.test.js",
+    "serve": "node tools/serve.js"
+  },
+  "devDependencies": {
+    "jpeg-js": "^0.4.4"
+  }
+}
